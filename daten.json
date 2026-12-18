@@ -1,0 +1,157 @@
+{
+ "firma": "DIECKMANN",
+ "firma_genitiv": "von DIECKMANN",
+ "stelle": "Facharbeiter im Straßen- und Tiefbau (m/w/d)",
+ "ort": "Osnabrück",
+ "plz": "49084",
+ "branche": "strassen_tiefbau",
+ "stelle_id": 1581,
+ "farbe_primary": "#C8000A",
+ "farbe_secondary": "#2B2B2B",
+ "region_badge": "Osnabrück & Umgebung",
+ "benefit_top": "Urlaubs- und Weihnachtsgeld",
+ "benefits": [
+  "Urlaubsgeld und Weihnachtsgeld",
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Kurzer Freitag",
+  "Keine Montageeinsätze mit Übernachtung",
+  "Betriebliche Altersvorsorge und vermögenswirksame Leistungen",
+  "Fahrrad-Leasing",
+  "Corporate Benefits, Epassi und Rabatte bei Partnerunternehmen",
+  "Kostenübernahme für berufliche Zertifizierungen",
+  "Interne Karrierechancen und flache Hierarchien",
+  "Freundliches Arbeitsklima und regelmäßige Firmenfeiern"
+ ],
+ "aufgaben": [
+  "Bauarbeiten im Straßen-, Kanal- oder Rohrleitungsbau",
+  "Du bedienst moderne Baumaschinen und Baugeräte",
+  "Einrichtung und Absicherung von Baustellen",
+  "Einhaltung der Sicherheits- und Qualitätsvorgaben"
+ ],
+ "anforderung": "Du hast eine abgeschlossene Ausbildung als Straßenbauer, Kanalbauer, Rohrleitungsbauer, Tiefbaufacharbeiter, Anlagenmechaniker SHK (m/w/d) oder eine vergleichbare Qualifikation und den Führerschein Klasse B. Idealerweise hast du Berufserfahrung in einem dieser Fachbereiche, aber auch motivierte Berufseinsteiger sind willkommen. Du bringst handwerkliches Geschick und technisches Verständnis mit und arbeitest selbstständig, sorgfältig und zuverlässig im Team. Start zum nächstmöglichen Zeitpunkt.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Straßenbau / Tiefbau",
+   "icon": "🚧",
+   "qualifikationen": [
+    {
+     "label": "Ausgelernt / Geselle",
+     "icon": "🎓"
+    },
+    {
+     "label": "Vorarbeiter / Polier / Meister",
+     "icon": "🏅"
+    },
+    {
+     "label": "Berufseinsteiger",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Kanal- / Rohrleitungsbau",
+   "icon": "🔧",
+   "qualifikationen": [
+    {
+     "label": "Ausgelernt / Geselle",
+     "icon": "🎓"
+    },
+    {
+     "label": "Vorarbeiter / Polier / Meister",
+     "icon": "🏅"
+    },
+    {
+     "label": "Berufseinsteiger",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anlagenmechaniker SHK",
+   "icon": "🛠️",
+   "qualifikationen": [
+    {
+     "label": "Ausgelernt / Geselle",
+     "icon": "🎓"
+    },
+    {
+     "label": "Vorarbeiter / Polier / Meister",
+     "icon": "🏅"
+    },
+    {
+     "label": "Berufseinsteiger",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Ja, B und BE",
+   "icon": "🚚"
+  },
+  {
+   "label": "Ja, C / CE",
+   "icon": "🚛"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1927",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "600",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "DIECKMANN aus Osnabrück gibt es seit 1927. Ob Straßenbau, Kanalbau oder Rohrleitungsbau: Hier bringst du deine Erfahrung und Stärken in deinem Fachbereich ein, mit einem starken Team, auf regionalen Baustellen und ohne Montageeinsätze mit Übernachtung."
+ },
+ "kunde_tab": "159 DIECKMANN Bauen Umwelt",
+ "quelle": "https://dieckmann-bau.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-bagger.jpg",
+ "bilder": [
+  "img/portal/lp-01-daumen.jpg",
+  "img/portal/lp-02-asphalt.jpg",
+  "img/portal/lp-03-kanalbau.jpg",
+  "img/portal/lp-04-pflaster.jpg",
+  "img/portal/lp-05-leitungen.jpg",
+  "img/portal/lp-06-firmenfest.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Osnabrück (49084)"
+ },
+ "meta_geo": [
+  "Hannoversche Straße 80, 49084 Osnabrück"
+ ]
+}
